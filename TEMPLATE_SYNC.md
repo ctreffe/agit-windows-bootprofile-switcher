@@ -1,5 +1,71 @@
 # Template synchronization state
 
+## Selected synchronization — 2026-11-15
+
+Status: completed for the selected continuing-workflow source adoption.
+Independent source/skill/link and preservation evidence was obtained on 2026-11-15.
+This is a working-tree adoption checkpoint, not a commit or runtime qualification.
+
+- Verified source: https://github.com/ctreffe/ai-template-dev.
+- Previous compared baseline: `a5044248b894a87a86ab64c1cb9afd659ffa5f8b`.
+- Compared clean source: `92cf8fbc2aefd515f6e287afc6328eb91a218673`; no working-tree overlay.
+- Scope: TVDR-0089 continuing-workflow guidance, plus current-state consistency.
+- This ledger is the sole durable synchronization record. Earlier snapshots and
+  deliberate rejections below remain historical evidence; no separate manifest.
+
+| Source path / concept | Outcome | Local application or reason |
+| --- | --- | --- |
+| `.agents/skills/manage-codex-config/SKILL.md` | adapted | Approved default/client-load or required Git-operation guidance, preserving local rules. |
+| `.agents/skills/manage-restricted-storage/SKILL.md` | adapted | Approved default/client-load or required Git-operation guidance, preserving local rules. |
+| `.agents/skills/manage-restricted-storage/references/codex-permissions.md` | adopted | Approved default/client-load or required Git-operation guidance, preserving local rules. |
+| `.agents/skills/manage-restricted-storage/references/profile-usability.md` | adopted | Approved default/client-load or required Git-operation guidance, preserving local rules. |
+| `CODEX_CONFIGURATION.md` | adapted | Approved default/client-load or required Git-operation guidance, preserving local rules. |
+| `GIT_TRANSPORT.md` | adopted | Approved default/client-load or required Git-operation guidance, preserving local rules. |
+| `.agents/skills/start-project/SKILL.md`, `PROJECT_SETUP.md` | rejected | Initialization is complete; absent initializer stays absent and retained setup remains provenance. |
+| Source `CHANGELOG.md`, `TASK_HANDOFF.md` | rejected | Source release/task history is not project history or the current project task. |
+| Earlier rejected/deferred/conflicting changes | reviewed unchanged | No carried deferred/conflicting adoption item; prior deliberate rejections remain applicable. |
+| Source `README.md`, `README.de.md` | reviewed unchanged | No new source delta; retained TEMPLATE_README guides and project introductions remain distinct. |
+| Active skills and adjacent metadata | reviewed | 20 ongoing skills; initializer/creation skills intentionally absent. Local-only skills: none. |
+
+Local adaptations, project decisions, current work, license/version, native Git
+routes, actual config/protection state and storage mappings remain authoritative.
+Review included current guidance and prior ledger classifications, not merely
+new-file comparison. No private-source, real-data, cloud, runtime or host test,
+config activation, installation, staging, commit or push is part of adoption.
+
+Validation, independently obtained for this project:
+
+- Both changed skills passed this repository's scripts/Test-CodexSkill.ps1 using
+  the existing Governance-managed Python/PyYAML 6.0.3 interpreter via -PythonPath;
+  no environment activation or installation. Skill metadata outside these edits
+  and the active inventory remain preserved.
+- Governance's exact-file Markdown check passed 11 local targets across
+  manage-codex-config, both profile references, CODEX_CONFIGURATION.md and
+  GIT_TRANSPORT.md, including the new procedural anchors; no skipped target.
+- Source-delta and local-adaptation review, exact planned-byte readback and
+  before/after preservation checks passed. Existing HEAD, main branch and empty
+  index are unchanged. Current project work and non-selected skills are preserved.
+- Full suites, whitespace/milestone gates, runtime/render/host tests, actual
+  configuration loading/activation and private-source checks were not run.
+  Historical domain evidence remains dated; no new operational acceptance.
+
+Project-specific preservation: Dev remains the selected ongoing source after the historical Project seed. Preserve CODEX, boot/account/service/registry/rollback controls and absent initialization scaffolds.
+
+Selected resulting file bytes (SHA-256, before any later edit):
+
+| Path | SHA-256 |
+| --- | --- |
+| `.agents/skills/manage-codex-config/SKILL.md` | `610b381c40f5f283742193d6b94e769ae13c6e1993ce2150c36e551043b274c1` |
+| `.agents/skills/manage-restricted-storage/SKILL.md` | `6ff358f61014f308594a54783e29102332c198136e52a486bff92500a9c1372d` |
+| `.agents/skills/manage-restricted-storage/references/codex-permissions.md` | `1996ccee5ff5c12693a8b35da34d07a11b3123e10dae98d0b905caf1a63e8169` |
+| `.agents/skills/manage-restricted-storage/references/profile-usability.md` | `7b2969ef8e54a95f9b8a2fce7e252a190b0c34b287ad0d850008f84a8c48996d` |
+| `CODEX_CONFIGURATION.md` | `b4047a47eac8bf8fe564490b466776a6c0b95cd8b59ea885ffaf75197b51148c` |
+| `GIT_TRANSPORT.md` | `a5722af62252fb92922b6cbf30d4432d0a2c1ff343e7833451ef20c9ad5ee5a6` |
+
+Reconsider selected outcomes when their source contract or local requirements
+change. Rejected initialization/history items require a separately selected
+new initialization or project-history scope; template recency alone is insufficient.
+
 ## Sync-state storage
 
 TEMPLATE_SYNC.md is the sole durable owner of source revisions, baseline/overlay
@@ -14,9 +80,9 @@ This storage correction changes no adoption checkpoint or project authority.
 - Verified source: https://github.com/ctreffe/ai-template-dev.
 - Initial project provenance: [PROJECT_CONTEXT.md](PROJECT_CONTEXT.md).
 - Previous full comparison: `d782a842cc5733d34c60a6bce39ddca5a65a9b64`; later selected follow-ups were reviewed again.
-- Last compared upstream commit/date: `a5044248b894a87a86ab64c1cb9afd659ffa5f8b` / 2026-11-08; clean local source.
-- Latest selected adoption checkpoint: `a5044248b894a87a86ab64c1cb9afd659ffa5f8b`; NOV08 ongoing-workflow outcomes independently validated on 2026-11-08.
-- Fully resolved through: `a5044248b894a87a86ab64c1cb9afd659ffa5f8b` for compared source changes, adopted/adapted or deliberately rejected below; no deferred/conflicting adoption item remains.
+- Last compared upstream commit/date: `92cf8fbc2aefd515f6e287afc6328eb91a218673` / 2026-11-15; clean local source.
+- Latest selected adoption checkpoint: `92cf8fbc2aefd515f6e287afc6328eb91a218673`; NOV15 outcomes validated on 2026-11-15 in the working tree.
+- Fully resolved through: `92cf8fbc2aefd515f6e287afc6328eb91a218673` for compared changes, adopted/adapted or deliberately rejected; no outstanding deferred/conflicting adoption item.
 - [Pre-sync lineage, earlier selections, domain evidence and limitations](https://github.com/ctreffe/agit-windows-bootprofile-switcher/blob/52bfb1080a6871ef8ca55a8a52eb4568532a3dfd/TEMPLATE_SYNC.md).
   No unresolved deferred/conflicting adoption item was carried from that record;
   deferred operational/domain tests remain open, not new template-adoption evidence.
