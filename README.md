@@ -429,7 +429,7 @@ Core project documents:
 - [README.de.md](README.de.md) – German project documentation
 - [CHANGELOG.md](CHANGELOG.md) – version history
 - [COLLABORATION.md](COLLABORATION.md) – AGIT Collaboration Model
-- [CODEX.md](CODEX.md) – local Codex operating policy
+- [CODEX.md](provenance/CODEX.md) – local Codex operating policy
 - [PHILOSOPHY.md](PHILOSOPHY.md) – project philosophy
 - [DOCUMENTATION.md](DOCUMENTATION.md) – documentation standards
 - [REPOSITORY.md](REPOSITORY.md) – repository and Git standards

@@ -1,7 +1,11 @@
 # ChatGPT.md
 
+> Historical evidence retained on 2026-11-15. Dates, validation and task
+> instructions below describe their original scope, not current authority.
+> Start with the repository AGENTS.md and PROJECT_CONTEXT.md for current work.
+
 > Current task routing and generic collaboration are defined by AGENTS.md and
-> COLLABORATION.md under [PDR-0003](docs/decisions/PDR-0003-current-template-workflow-authority.md). This retained document
+> COLLABORATION.md under [PDR-0003](../docs/decisions/PDR-0003-current-template-workflow-authority.md). This retained document
 > supplies supplemental local/domain safeguards. Historical task examples and
 > former prompt procedures do not override current skills or create additional
 > workflow/confirmation gates. Access, private transmission, protected Git,
@@ -24,7 +28,7 @@ Although this document is named **ChatGPT.md**, it is intentionally written for 
 
 The model exists to make collaboration reproducible across conversations and across projects. A new session should be able to reconstruct the project state from the repository, not from private memory or chat history.
 
-Codex-specific local execution rules are documented separately in `CODEX.md`. This keeps the general Collaboration Model separate from machine-local operating policy.
+Codex-specific local execution rules are documented separately in `provenance/CODEX.md`. This keeps the general Collaboration Model separate from machine-local operating policy.
 
 ---
 
@@ -221,7 +225,7 @@ existing upstream unless the maintainer excludes push. Skill invocation alone
 grants no Git authority. Force-push, other refs, remote changes, tags and release
 publication remain outside this bundle; other protected actions still need
 separate authority. This changes neither content-access nor publication rules.
-See [PDR-0002](docs/decisions/PDR-0002-bounded-commit-and-push-authority.md).
+See [PDR-0002](../docs/decisions/PDR-0002-bounded-commit-and-push-authority.md).
 
 Repository history is maintainer-controlled project memory.
 
@@ -722,7 +726,7 @@ Some template elements are standardized project artifacts rather than free-form 
 
 This includes the AI Collaboration Note in `README.md` and `README.de.md`.
 
-Derived projects should place an AI Collaboration Note directly below the README badges. The note should preserve the template note's disclosure purpose, structure and visibility, point readers to `ChatGPT.md`, and use wording that is factually correct for the derived project. The literal template wording should not be copied when it would incorrectly claim that a derived project maintains the AGIT Collaboration Model.
+Derived projects should place an AI Collaboration Note directly below the README badges. The note should preserve the template note's disclosure purpose, structure and visibility, point readers to `provenance/ChatGPT.md`, and use wording that is factually correct for the derived project. The literal template wording should not be copied when it would incorrectly claim that a derived project maintains the AGIT Collaboration Model.
 
 When updating an existing project, the assistant should check whether required standard artifacts are present and consistent with the template.
 
@@ -737,7 +741,7 @@ Every document should have a clear role:
 - `README.md` explains the project to users and contributors.
 - `PROJECT_CONTEXT.md` explains the current state.
 - `CHANGELOG.md` records version history.
-- `ChatGPT.md` defines the collaboration model.
+- `provenance/ChatGPT.md` defines the collaboration model.
 - `PHILOSOPHY.md` defines engineering principles.
 - Decision records explain important decisions and durable reasoning, when used.
 

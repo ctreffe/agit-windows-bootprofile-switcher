@@ -22,3 +22,5 @@ minor implementation choices.
 - [PDR-0003: Current Template Workflow Authority](PDR-0003-current-template-workflow-authority.md)
 
 - [PDR-0004: Milestone Version Tag Bundle](PDR-0004-milestone-version-tag-bundle.md) — partially supersedes PDR-0002 for milestone tags.
+
+- [PDR-0005: Consolidated Collaboration Guidance](PDR-0005-consolidated-collaboration-guidance.md) — Accepted.

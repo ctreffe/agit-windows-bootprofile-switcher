@@ -196,3 +196,37 @@ Use `review-code` for selected interactive code review, `test-code` for an agree
 operational run with one retained report and `setup-test-environment` for a
 portable definition and requested reconstruction. Readiness is not behavior
 coverage; invocation grants no installation, real-data or external-effect authority.
+
+## Supplemental local execution safeguards
+
+This section replaces the active supplemental role of the former CODEX.md and
+ChatGPT.md under PDR-0005. Their historical text remains in provenance/.
+AGENTS.md and this contract own current routing; historical generic procedures
+create no additional workflow or confirmation gates.
+
+- Prefer local analysis and existing project tools. Minimize network activity;
+  ask before downloads/installations, external browser automation, APIs,
+  privilege or changes outside the selected repository. Use ignored local
+  environments; no global installation or hidden system/security changes.
+- Never transmit credentials, keys, tokens, .env files or private project data.
+  Repository uploads and artifact sharing require their separate exact approval.
+  Package downloads can disclose dependency/environment metadata. Keep generated
+  archives and reports local unless sharing is selected. Automated scanners are
+  warning tools, not access, sanitization or publication approval.
+- Sensitive logs, dumps, screenshots and machine state require exact scoped
+  approval; prefer sanitized fixtures. Do not inventory closed areas first.
+  Assistant access, versioning and external sharing are independent decisions.
+- Registry, services, Scheduled Tasks, firewall, accounts, bcdedit and other boot
+  operations need explicit host-operation/privilege authority. Preserve rollback,
+  recovery and the established boot/account/service safety checks. Never run
+  host-changing scripts as a test shortcut. Device logs/backups/state stay local.
+- GitHub Desktop remains a supported maintainer route. Current commit/milestone
+  skills and their exact authority bundles govern agent Git work; do not revive
+  old tag restrictions or implicit Git permissions from historical documents.
+  Index selections require the specific request or corresponding commit grant.
+- Keep actual runtime/hardware/GUI acceptance separate from source and synthetic
+  checks. Prepare the smallest maintainer-run acceptance step where required;
+  incorporate reviewed evidence without claiming unperformed validation.
+- Preserve real artifact integrity, source/fixture/documentation relationships,
+  public human-AI disclosure, negative findings and actual delivery limitations.
+  A conceptual list, test inventory or intended archive is not a delivered artifact.

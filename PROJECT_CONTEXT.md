@@ -219,8 +219,8 @@ before deciding the module boundary or implementing policy changes.
   sensitive-output workflow
 - `docs/decisions/` - durable architecture decisions
 - `CHANGELOG.md` - completed version history and unreleased changes
-- `ChatGPT.md` - AGIT Collaboration Model
-- `CODEX.md` - local Codex operating policy
+- `provenance/ChatGPT.md` - AGIT Collaboration Model
+- `provenance/CODEX.md` - local Codex operating policy
 - `PHILOSOPHY.md` - project engineering principles
 - `DOCUMENTATION.md` - project documentation standards
 - `REPOSITORY.md` - repository and Git standards
@@ -253,7 +253,7 @@ become useful as maintained project documents.
   lifecycle, deployment, security, privacy and durable roadmap changes;
 - separate approval for inspecting sensitive inputs, versioning artifacts and
   publishing them;
-- maintainer-controlled Git history according to `ChatGPT.md` and `CODEX.md`.
+- maintainer-controlled Git history according to `provenance/ChatGPT.md` and `provenance/CODEX.md`.
 
 This file describes the current state and should remain concise. Historical
 detail belongs in `CHANGELOG.md`, decision records, component documentation and

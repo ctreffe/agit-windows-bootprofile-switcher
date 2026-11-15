@@ -318,7 +318,7 @@ This project follows Semantic Versioning.
 
 ### Added
 
-- Add `CODEX.md` as the local Codex operating policy for this repository.
+- Add `provenance/CODEX.md` as the local Codex operating policy for this repository.
 - Add local tool, Codex workspace and generated artifact ignore rules from the current AGIT Project Template.
 - Restore the AI Collaboration Note in both README files with project-specific wording.
 - Add A4 profile-specific startup script execution for Mode A and Mode B.

@@ -404,3 +404,26 @@ remain separately controlled and incomplete. Runtime tests, whitespace and full
 engineering/family/milestone gates were not required for this bounded workflow
 update and were not run. No protected Git action or publication occurred.
 This sync closes no project milestone or operational evidence gap.
+
+## 2026-11-15 selected storage and structure adaptation
+
+The maintainer selected the six findings in Governance's storage/structure review;
+TVDR-0093 records the shared convention. This is a selected working-tree adaptation,
+not a new upstream baseline, full template synchronization or milestone closure.
+Existing compared/adopted/resolved revisions and source-path hashes above retain
+their dated meaning; no remote or protected Git action is implied.
+
+The ordinary synchronized project area now has one ignored storage.local.json
+project_root; input, materials and selected output derive from it. The example,
+helper, guidance and selected workflow skills follow that contract. Independent
+sources and stronger domain-specific boundaries retain their separate mappings.
+No new setup document or setup workflow is introduced.
+
+PDR-0005 consolidates supplemental safeguards into COLLABORATION.md; CODEX.md and ChatGPT.md remain complete historical records under provenance/.
+
+The changed skills passed the pinned Codex skill validator; the ordinary helper passed invented-only behavior checks including JSON configuration, hashes, unavailable files and junction refusal. Changed PowerShell sources passed parsing.
+Safe-scope source links were checked across the selected change. These results
+do not establish actual confidential-source readiness, provider convergence,
+second-device acceptance, deployment, publication or a real project render.
+Actual local payload copies were neither read nor removed. Unselected runtime,
+protection, full-family and milestone gates remain outside this task's evidence.

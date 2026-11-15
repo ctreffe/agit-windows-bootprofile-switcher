@@ -143,7 +143,7 @@ Choose the record type by decision subject:
 - **PDR — Project Decision Record:** scope, roadmap, collaboration, privacy, repository structure, release model or governance.
 - **DDR — Documentation Decision Record:** user documentation, reference structure, terminology, examples, screenshots or documentation QA.
 
-Templates live in [docs/decisions/](docs/decisions/). Create a record when future maintainers will need the context, rationale and consequences; routine implementation details belong in code, tests or ordinary documentation instead.
+Templates live in [docs/decisions/](docs/decisions). Create a record when future maintainers will need the context, rationale and consequences; routine implementation details belong in code, tests or ordinary documentation instead.
 
 ## Continuous Improvement
 

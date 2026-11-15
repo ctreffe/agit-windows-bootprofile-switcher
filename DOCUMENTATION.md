@@ -16,8 +16,8 @@ implemented and validated behavior rather than an earlier plan.
 - `docs/decisions/` contains durable ADRs, PDRs and DDRs.
 - `docs/modules/`, `docs/deployment/`, `docs/discovery/`, `docs/poc/` and
   `docs/release/` contain focused technical and user guidance.
-- `COLLABORATION.md` defines the current collaboration model. `ChatGPT.md` and
-  `CODEX.md` retain supplemental local/domain safeguards; `PHILOSOPHY.md`
+- `COLLABORATION.md` defines the current collaboration model. `provenance/ChatGPT.md` and
+  `provenance/CODEX.md` retain supplemental local/domain safeguards; `PHILOSOPHY.md`
   defines engineering principles.
 - `CONTINUATION_PROMPT.md`, `HARMONIZATION_PROMPT.md` and
   `RETROSPECTIVE_PROMPT.md` are compatibility pointers to current skills.

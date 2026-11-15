@@ -452,7 +452,7 @@ Zentrale Projektdokumente:
 - [README.de.md](README.de.md) – deutsche Projektdokumentation
 - [CHANGELOG.md](CHANGELOG.md) – Versionshistorie
 - [COLLABORATION.md](COLLABORATION.md) – AGIT Collaboration Model
-- [CODEX.md](CODEX.md) – lokale Codex Operating Policy
+- [CODEX.md](provenance/CODEX.md) – lokale Codex Operating Policy
 - [PHILOSOPHY.md](PHILOSOPHY.md) – Projektphilosophie
 - [DOCUMENTATION.md](DOCUMENTATION.md) – Dokumentationsstandards
 - [REPOSITORY.md](REPOSITORY.md) – Repository- und Git-Standards

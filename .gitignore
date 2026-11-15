@@ -75,3 +75,6 @@ RESTRICTED_STORAGE.local.md
 # Local temporary work; retain only the public folder guide
 /temp/*
 !/temp/README.md
+
+# Device-local ordinary synchronized project root
+/storage.local.json

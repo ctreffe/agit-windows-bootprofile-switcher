@@ -2,7 +2,7 @@
 
 This document describes the engineering philosophy of BootProfile Switcher.
 
-It complements the Collaboration Model in `ChatGPT.md` by documenting the
+It complements the Collaboration Model in `provenance/ChatGPT.md` by documenting the
 principles that influence technical decisions throughout the lifetime of the
 project.
 

@@ -1,7 +1,11 @@
 # CODEX.md
 
+> Historical evidence retained on 2026-11-15. Dates, validation and task
+> instructions below describe their original scope, not current authority.
+> Start with the repository AGENTS.md and PROJECT_CONTEXT.md for current work.
+
 > Current task routing and generic collaboration are defined by AGENTS.md and
-> COLLABORATION.md under [PDR-0003](docs/decisions/PDR-0003-current-template-workflow-authority.md). This retained document
+> COLLABORATION.md under [PDR-0003](../docs/decisions/PDR-0003-current-template-workflow-authority.md). This retained document
 > supplies supplemental local/domain safeguards. Historical task examples and
 > former prompt procedures do not override current skills or create additional
 > workflow/confirmation gates. Access, private transmission, protected Git,
@@ -12,7 +16,7 @@
 
 This document defines how Codex may operate locally when assisting with AGIT repositories.
 
-`ChatGPT.md` defines the general AGIT Collaboration Model. `CODEX.md` defines the local execution rules for Codex on the maintainer's machine.
+`provenance/ChatGPT.md` defines the general AGIT Collaboration Model. `provenance/CODEX.md` defines the local execution rules for Codex on the maintainer's machine.
 
 The purpose of this file is to make local AI-assisted work transparent, controlled and reproducible.
 
@@ -33,7 +37,7 @@ It covers:
 - data disclosure
 - delivery expectations
 
-It does not replace the Collaboration Model in `ChatGPT.md`.
+It does not replace the Collaboration Model in `provenance/ChatGPT.md`.
 
 ---
 
@@ -71,7 +75,7 @@ existing upstream unless the maintainer excludes push. Skill invocation alone
 grants no Git authority. Force-push, other refs, remote changes, tags and release
 publication remain outside this bundle; other protected actions still need
 separate authority. This changes neither content-access nor publication rules.
-See [PDR-0002](docs/decisions/PDR-0002-bounded-commit-and-push-authority.md).
+See [PDR-0002](../docs/decisions/PDR-0002-bounded-commit-and-push-authority.md).
 
 ---
 
@@ -296,8 +300,8 @@ Codex should not hide limitations behind confident wording.
 
 Use the project documents as follows:
 
-- `ChatGPT.md` defines the general collaboration model.
-- `CODEX.md` defines local Codex operating rules.
+- `provenance/ChatGPT.md` defines the general collaboration model.
+- `provenance/CODEX.md` defines local Codex operating rules.
 - `PROJECT_CONTEXT.md` describes the current project state and next development focus.
 - `README.md` and `README.de.md` define the user-facing project entry points.
 - `docs/roadmap.md` defines the current milestone sequence and boundaries.

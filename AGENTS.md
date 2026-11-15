@@ -110,11 +110,11 @@ or permission to write another repository. See [TEMPLATE_SYNC.md](TEMPLATE_SYNC.
 
 ## Retained local policy
 
-Read CODEX.md when its execution, network, private-transmission or host-operation
-rules apply; those safeguards remain binding. ChatGPT.md retains domain notes,
-not a parallel generic task method. Current task routing is defined here and
-in COLLABORATION.md; the legacy prompt paths redirect to current skills.
-See [PDR-0003](docs/decisions/PDR-0003-current-template-workflow-authority.md).
+COLLABORATION.md's supplemental local execution safeguards own the preserved
+execution, network, private-transmission and Windows host-operation rules.
+Former CODEX.md and ChatGPT.md are historical evidence under provenance/;
+they are not parallel active instruction layers. PDR-0005 supersedes only
+PDR-0003's assignment of supplemental authority to those legacy files.
 
 ## Adopted ongoing template methods
 
