@@ -215,6 +215,7 @@ supplies no additional authority. The local decision is [PDR-0004](docs/decision
 | [`review-code`](.agents/skills/review-code/SKILL.md) | Explicit | Explain existing code or changes in numbered rounds, normally four blocks, and pause for feedback. |
 | [`manage-restricted-storage`](.agents/skills/manage-restricted-storage/SKILL.md) | Explicit | Manage a restricted area and approved metadata while preserving fixture, runtime and effect boundaries. |
 | [`record-idea`](.agents/skills/record-idea/SKILL.md) | Agent or explicit | Capture existing ideas on a clear retention request in the owning backlog; transfer authority remains separate. |
+| [`refine-text`](.agents/skills/refine-text/SKILL.md) | Explicit | Refine a text or passage in numbered rounds or request a complete revised draft. |
 | [manage-codex-config](.agents/skills/manage-codex-config/SKILL.md) | Agent or explicit |
 | [reuse-fixes](.agents/skills/reuse-fixes/SKILL.md) | Agent or explicit |
 | [review-project](.agents/skills/review-project/SKILL.md) | Explicit |

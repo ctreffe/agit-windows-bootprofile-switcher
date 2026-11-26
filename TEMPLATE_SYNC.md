@@ -1,5 +1,23 @@
 # Template synchronization state
 
+## Selected text refinement adoption — 2026-11-26
+
+Status: completed for the selected refine-text workflow.
+
+- Source template: ai-template-dev.
+- Previous comparison checkpoint: `92cf8fbc2aefd515f6e287afc6328eb91a218673`.
+- Compared source: HEAD `bc257b0f016e128d7261922376b7ca2f920c4be2` plus the selected local refine-text overlay.
+- Skill and explicit-only invocation metadata adopted as supplied.
+  SHA-256 for `SKILL.md`: `2a3d1660ade4bdcbc679692c13c57819510d414a73d712ea2a35d8b75b768c51`.
+  SHA-256 for `agents/openai.yaml`: `a1499d95abd8447558c535fe5554adcc3c9b988a0a39264a6283d430effe1e94`.
+- Source README rows adapted in `TEMPLATE_README.md` and
+  `TEMPLATE_README.de.md`. Project introductions and local guidance retained.
+
+Owning skill validation, exact source readback, local links and bilingual guide
+preservation passed. This checkpoint records the selected change. Prior
+adoption, deferred and rejection decisions retain their original scope. Live
+Codex invocation and milestone validation remain deferred.
+
 ## Selected synchronization — 2026-11-15
 
 Status: completed for the selected continuing-workflow source adoption.

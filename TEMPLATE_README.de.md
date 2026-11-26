@@ -229,6 +229,7 @@ Die lokale Entscheidung steht in [PDR-0004](docs/decisions/PDR-0004-milestone-ve
 | [`review-code`](.agents/skills/review-code/SKILL.md) | Explizit | Erklärt bestehenden Code oder Änderungen in nummerierten Runden, gewöhnlich vier Blöcken, und wartet auf Rückmeldung. |
 | [`manage-restricted-storage`](.agents/skills/manage-restricted-storage/SKILL.md) | Explizit | Verwaltet einen gesperrten Bereich und freigegebene Metadaten unter Wahrung der Fixture-, Laufzeit- und Effektgrenzen. |
 | [`record-idea`](.agents/skills/record-idea/SKILL.md) | Agent oder explizit | Hält auf klaren Erfassungswunsch vorhandene Ideen im zuständigen Backlog fest; Transferrechte bleiben separat. |
+| [`refine-text`](.agents/skills/refine-text/SKILL.md) | Explizit | Überarbeitet Texte oder Abschnitte in nummerierten Runden und liefert auf ausdrücklichen Wunsch eine vollständige Neufassung. |
 | [manage-codex-config](.agents/skills/manage-codex-config/SKILL.md) | Agent oder explizit |
 | [reuse-fixes](.agents/skills/reuse-fixes/SKILL.md) | Agent oder explizit |
 | [review-project](.agents/skills/review-project/SKILL.md) | Explizit |
