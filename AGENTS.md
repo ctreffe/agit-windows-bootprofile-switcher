@@ -43,6 +43,8 @@ Resident contract for BootProfile Switcher.
   Git, publication or standing authority.
 - Ask before dependencies, installation, privilege, external operations,
   outside writes or transmission; access, versioning and publication differ.
+- The ordinary task request authorizes [in-scope writes to approved sync storage](SYNCHRONIZED_STORAGE.md#routine-writes-in-approved-scope)
+  without a control word or repeat confirmation.
 - Retry unchanged once only if plausibly transient. For clear or recurring
   failures, use `reuse-fixes` to consult this repository's confirmed fixes,
   continue within existing authority and ask only for a missing approval or

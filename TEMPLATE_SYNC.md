@@ -1,5 +1,19 @@
 # Template synchronization state
 
+## Selected routine sync-storage adoption — 2026-12-01
+
+- Source template: `ai-template-dev`. Previous comparison: `bc257b0f016e128d7261922376b7ca2f920c4be2`.
+- Selected source commit: `91b35d3f615eece3998bb01bba736c81e5ca8a2e` (Governance TVDR-0095).
+- `AGENTS.md` and `SYNCHRONIZED_STORAGE.md`: adapt the approved routine-write
+  rule in place, preserving local access, provider and data boundaries.
+- Source changelog and other source changes are outside this selection.
+  Prior adoption and rejection decisions and the fully resolved baseline retain
+  their recorded scope.
+
+Evidence: selected source diff, local policy and anchor review. This is a
+documentation checkpoint. Actual sync writes, provider convergence and sandbox
+qualification require their own project evidence.
+
 ## Selected text refinement adoption — 2026-11-26
 
 Status: completed for the selected refine-text workflow.

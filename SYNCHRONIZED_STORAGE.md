@@ -99,6 +99,17 @@ the exact required outside-write and provider authority. Do not copy existing
 repository folders wholesale. Connecting another host normally changes only
 its ignored mappings and verifies the existing project marker.
 
+## Routine writes in approved scope
+
+An ordinary work request authorizes writing the requested files to an already
+approved, mapped sync folder when those files are approved for assistant access
+and storage with that provider. Proceed without a control word or repeat
+confirmation. Use any platform approval required for the exact write.
+
+Ask when action, content, provider or destination authority is missing or
+unclear. Direct provider uploads, other external transfers, publication and
+protected Git actions follow their separate approval rules.
+
 For routine reads/writes, use known catalog IDs and exact mapped paths. Reuse
 unchanged checks during the task; recheck after a device/path/classification
 change, conflicting identity, unavailable file or evidence of concurrent edits.
